@@ -4,6 +4,72 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Festival Navideño de Teror 2026</title>
+    <style>
+        body {
+            background-color: #f9f5f0;
+            color: #2b2b2b;
+            font-family: Verdana, Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.5;
+            margin: 20px;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: Georgia, serif;
+        }
+
+        h1 {
+            color: #8b1e24;
+            font-size: 28px;
+        }
+
+        h2 {
+            color: #1f5132;
+            font-size: 22px;
+        }
+
+        h3, h4 {
+            color: #8b1e24;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        th, td {
+            border: 1px solid #8b1e24;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #1f5132;
+            color: #ffffff;
+        }
+
+        button {
+            background-color: #8b1e24;
+            color: #ffffff;
+            padding: 10px 18px;
+            border: none;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        fieldset {
+            margin-bottom: 15px;
+            padding: 12px;
+            border: 1px solid #c9973e;
+        }
+
+        legend {
+            color: #1f5132;
+            font-weight: bold;
+        }
+    </style>
 </head>
 <body>
     <header id="inicio">
@@ -161,7 +227,69 @@
 
         <section id="inscripcion">
             <h2>Formulario de inscripción</h2>
-            <p>En la siguiente fase se añadirá el formulario de inscripción a las actividades y talleres.</p>
+            <p>Rellena el siguiente formulario para reservar plaza en los talleres y actividades del festival:</p>
+            <form action="https://webhook.site/0fb806be-08a9-48d6-937b-58fc99afb88c" method="POST">
+                <fieldset>
+                    <legend>Datos personales</legend>
+                    <p>
+                        <label for="nombre">Nombre y apellidos:</label><br>
+                        <input type="text" id="nombre" name="nombre" required maxlength="80" placeholder="Ej. Laura Pérez Santana">
+                    </p>
+                    <p>
+                        <label for="correo">Correo electrónico:</label><br>
+                        <input type="email" id="correo" name="correo" required placeholder="ejemplo@correo.com">
+                    </p>
+                    <p>
+                        <label for="telefono">Teléfono:</label><br>
+                        <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" title="Introduce 9 dígitos sin espacios" placeholder="612345678">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Participación en el festival</legend>
+                    <p>
+                        <label for="actividad">Actividad preferida:</label><br>
+                        <select id="actividad" name="actividad" required>
+                            <option value="">-- Selecciona una actividad --</option>
+                            <option value="concierto-coro">Concierto del Coro Polifónico Villa Mariana</option>
+                            <option value="taller-belenes">Taller de Belenes Tradicionales</option>
+                            <option value="taller-infantil">Taller infantil de postales y adornos</option>
+                            <option value="parranda-navidena">Actuación de la Parranda Navideña Los Álamos</option>
+                        </select>
+                    </p>
+
+                    <p>Horario preferido:</p>
+                    <p>
+                        <input type="radio" id="horario-manana" name="horario" value="manana" required>
+                        <label for="horario-manana">Mañana (11:00 - 14:00)</label><br>
+                        <input type="radio" id="horario-tarde" name="horario" value="tarde">
+                        <label for="horario-tarde">Tarde (16:30 - 19:30)</label><br>
+                        <input type="radio" id="horario-noche" name="horario" value="noche">
+                        <label for="horario-noche">Noche (19:30 - 22:30)</label>
+                    </p>
+
+                    <p>Servicios de interés:</p>
+                    <p>
+                        <input type="checkbox" id="serv-aparcamiento" name="servicios[]" value="aparcamiento">
+                        <label for="serv-aparcamiento">Zona de aparcamiento en Los Llanos</label><br>
+                        <input type="checkbox" id="serv-infantil" name="servicios[]" value="zona-infantil">
+                        <label for="serv-infantil">Espacio infantil supervisado</label><br>
+                        <input type="checkbox" id="serv-guagua" name="servicios[]" value="guagua-especial">
+                        <label for="serv-guagua">Información de guagua especial</label><br>
+                        <input type="checkbox" id="serv-adaptado" name="servicios[]" value="acceso-adaptado">
+                        <label for="serv-adaptado">Acceso adaptado para movilidad reducida</label>
+                    </p>
+
+                    <p>
+                        <label for="comentarios">Comentarios:</label><br>
+                        <textarea id="comentarios" name="comentarios" rows="4" cols="40" placeholder="Indica si vienes acompañado o cualquier consulta..."></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Enviar inscripción</button>
+                </p>
+            </form>
         </section>
 
         <section id="privacidad">
