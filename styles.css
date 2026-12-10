@@ -177,11 +177,13 @@ footer a:hover {
     border-radius: 6px;
     font-weight: bold;
     font-size: 14px;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
 }
 
 .menu a:hover {
     background-color: #c9973e;
     color: #1f1f1f;
+    transform: translateY(-2px);
 }
 
 /* =========================================
@@ -200,6 +202,12 @@ footer a:hover {
     border-radius: 8px;
     padding: 14px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.14);
 }
 
 .tarjeta h3 {
@@ -259,6 +267,10 @@ footer a:hover {
     color: #ffffff;
 }
 
+.tabla-programa tbody tr {
+    transition: background-color 0.2s ease;
+}
+
 .tabla-programa tbody tr:nth-child(even) {
     background-color: #f2f7f3;
 }
@@ -268,21 +280,22 @@ footer a:hover {
 }
 
 /* =========================================
-   6. FORMULARIO Y BOTONES
+   6. LISTAS INFORMATIVAS, FORMULARIO Y BOTONES
    ========================================= */
-.boton-enviar {
-    background-color: #8b1e24;
-    color: #ffffff;
-    padding: 10px 18px;
-    border: none;
-    border-radius: 6px;
-    font-size: 15px;
-    cursor: pointer;
+#informacion ol,
+#informacion ul {
+    padding-left: 22px;
+    margin-bottom: 16px;
+}
+
+#informacion li {
+    margin-bottom: 6px;
 }
 
 .formulario-inscripcion fieldset {
-    margin-bottom: 15px;
-    padding: 14px;
+    background-color: #fdfaf6;
+    margin-bottom: 18px;
+    padding: 16px;
     border: 1px solid #c9973e;
     border-radius: 8px;
 }
@@ -290,6 +303,76 @@ footer a:hover {
 .formulario-inscripcion legend {
     color: #1f5132;
     font-weight: bold;
+    padding: 0 6px;
+}
+
+.formulario-inscripcion label {
+    font-weight: bold;
+    color: #2b2b2b;
+    display: inline-block;
+    margin-bottom: 4px;
+}
+
+.grupo-opciones label {
+    font-weight: normal;
+    margin-left: 4px;
+}
+
+.formulario-inscripcion input[type="text"],
+.formulario-inscripcion input[type="email"],
+.formulario-inscripcion input[type="tel"],
+.formulario-inscripcion select,
+.formulario-inscripcion textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 9px 11px;
+    border: 1px solid #bfa78a;
+    border-radius: 6px;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 14px;
+    background-color: #ffffff;
+    color: #2b2b2b;
+}
+
+.formulario-inscripcion input:focus,
+.formulario-inscripcion select:focus,
+.formulario-inscripcion textarea:focus {
+    outline: none;
+    border-color: #1f5132;
+    box-shadow: 0 0 4px rgba(31, 81, 50, 0.35);
+}
+
+.boton-enviar {
+    background-color: #8b1e24;
+    color: #ffffff;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.boton-enviar:hover {
+    background-color: #1f5132;
+    transform: scale(1.03);
+}
+
+.volver-arriba {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 6px 14px;
+    background-color: #2b6b43;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.25s ease;
+}
+
+.volver-arriba:hover {
+    background-color: #c9973e;
+    color: #1f1f1f;
+    text-decoration: none;
 }
 
 /* =========================================
